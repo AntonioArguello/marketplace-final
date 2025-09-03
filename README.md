@@ -1,0 +1,14 @@
+- [x] - Deve ser possível cadastrar um usuário
+- [x] - Deve ser possível realizar upload de imagem
+- [x] - Deve ser possível se autenticar na aplicação
+
+- [x] - Deve ser exibida uma página de Dashboard
+- [x] - Deve ser exibida uma página de Listagem de Produtos
+- [x] - Deve ser possível filtrar a lista de produtos pelo campo de texto Pesquisa e pelo select Status
+- [x] - Os filtros aplicados na pesquisa devem ser perpetuados na URL da página
+- [x] - Deve ser possível criar um novo produto
+- [x] - Deve ser possível editar um produto já criado
+- [x] - Deve ser possível marcar um produto anunciado como vendido
+- [x] - Deve ser possível marcar um produto anunciado como desabilitado
+- [x] - Caso o produto esteja marcado como vendido ou desabilitado, não deve ser possível editar nada, a não ser o status
+- [x] - Deve ser possível se deslogar da aplicação
